@@ -5,8 +5,8 @@ def racs_kiir(racs):
         print()
 
 
-tarolo = [[[" O ", " O ", " O "],
+tarolo = [[" O ", " O ", " O "],
           [" O ", " O ", " O "],
-          [" O ", " O ", " O "]]]
+          [" O ", " O ", " O "]]
 
 racs_kiir(tarolo)
